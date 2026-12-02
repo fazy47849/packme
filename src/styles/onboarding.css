@@ -1,0 +1,362 @@
+/* Onboarding Steps 1–3 Styles — Faithful to Figma (userrole.jpg, about.jpg, invite team.jpg) */
+.onboarding-page {
+  min-height: 100vh;
+  background-color: var(--bg-shell);
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 56px;
+}
+
+.onboarding-container {
+  width: 100%;
+  max-width: 1260px;
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.onboarding-left {
+  max-width: 580px;
+  width: 100%;
+}
+
+.onboarding-step-label {
+  font-size: 16px;
+  font-weight: 400;
+  color: #D1D5DB;
+  margin-bottom: 32px;
+}
+
+.onboarding-title {
+  font-size: clamp(32px, 3.2vw, 44px);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: #FFFFFF;
+  margin-bottom: 14px;
+}
+
+.onboarding-subtitle {
+  font-size: 18px;
+  line-height: 1.5;
+  color: #D1D5DB;
+  max-width: 470px;
+  margin-bottom: 40px;
+}
+
+/* Step 1: Role Chips Layout (3 pairs matching userrole.jpg) */
+.role-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.role-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.role-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 56px;
+  padding: 12px 24px 12px 16px;
+  border-radius: 10px;
+  border: 1px solid var(--border-input);
+  background-color: transparent;
+  color: #F3F4F6;
+  font-size: 16px;
+  font-weight: 500;
+  transition: border-color var(--ease-fast), background-color var(--ease-fast), box-shadow var(--ease-fast);
+}
+
+.role-option:hover {
+  border-color: rgba(255, 255, 255, 0.55);
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+.role-option.selected {
+  border: 2px solid var(--blue-selected);
+  background-color: rgba(9, 123, 247, 0.08);
+  padding: 11px 23px 11px 15px;
+}
+
+.role-icon-badge {
+  width: 26px;
+  height: 26px;
+  border-radius: 9999px;
+  background-color: #FFFFFF;
+  color: var(--blue-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* Step 2 & 3 Form Grids */
+.onboarding-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.onboarding-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.onboarding-form .field-input,
+.onboarding-form .field-select {
+  height: 50px;
+  background-color: transparent;
+}
+
+/* Step 3: Invited Team List */
+.invited-section {
+  margin-top: 22px;
+}
+
+.invited-heading {
+  font-size: 14px;
+  font-weight: 500;
+  color: #E5E7EB;
+  margin-bottom: 12px;
+}
+
+.invited-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 210px;
+  overflow-y: auto;
+}
+
+.invited-row {
+  display: grid;
+  grid-template-columns: 1.55fr 1fr auto auto;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 16px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  background-color: rgba(255, 255, 255, 0.02);
+}
+
+.invited-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #FFFFFF;
+}
+
+.invited-email {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-top: 2px;
+  word-break: break-word;
+}
+
+.invited-dept {
+  font-size: 13px;
+  color: #E5E7EB;
+}
+
+.invited-role-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 16px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--blue-primary);
+  color: var(--blue-primary);
+  background-color: rgba(11, 139, 220, 0.08);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.invited-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-add-member-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 14px;
+  color: var(--blue-primary);
+  font-size: 14px;
+  font-weight: 500;
+  padding: 4px 0;
+}
+
+.btn-add-member-link:hover {
+  color: #38BDF8;
+}
+
+/* Bottom Navigation Row */
+.onboarding-nav {
+  margin-top: 52px;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.onboarding-nav.nav-step-1 {
+  margin-top: 84px;
+}
+
+.onboarding-nav.nav-step-3 {
+  margin-top: 28px;
+}
+
+.btn-back-square {
+  width: 46px;
+  height: 46px;
+  border-radius: 8px;
+  background-color: var(--bg-ice);
+  color: var(--blue-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: background-color var(--ease-fast);
+}
+
+.btn-back-square:hover {
+  background-color: #DCEFFD;
+}
+
+.btn-continue-wide {
+  flex: 1;
+  max-width: 450px;
+  height: 46px;
+  border-radius: 8px;
+  background-color: var(--blue-primary);
+  color: #FFFFFF;
+  font-size: 16px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color var(--ease-fast);
+}
+
+.btn-continue-wide:hover {
+  background-color: var(--blue-hover);
+}
+
+.btn-skip-link {
+  color: var(--blue-primary);
+  font-size: 15px;
+  font-weight: 500;
+  padding: 8px 6px;
+}
+
+.btn-skip-link:hover {
+  color: #38BDF8;
+  text-decoration: underline;
+}
+
+.onboarding-validation-banner {
+  margin-top: 14px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: rgba(220, 46, 47, 0.14);
+  border: 1px solid rgba(220, 46, 47, 0.35);
+  color: #FCA5A5;
+  font-size: 13px;
+}
+
+/* Right Column Illustration */
+.onboarding-right {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.onboarding-illustration {
+  width: 100%;
+  max-width: 480px;
+}
+
+/* Setup Confirmation Modal Extras */
+.setup-confirm-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 18px;
+  background: #14191F;
+  border: 1px solid var(--border-card);
+  border-radius: 12px;
+  padding: 16px 18px;
+}
+
+.setup-summary-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  font-size: 13.5px;
+}
+
+.setup-summary-row span:first-child {
+  color: var(--text-muted);
+}
+
+.setup-summary-row span:last-child {
+  color: var(--text-primary);
+  font-weight: 500;
+  text-align: right;
+}
+
+@media (max-width: 980px) {
+  .onboarding-page {
+    padding: 36px 28px;
+  }
+
+  .onboarding-container {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .onboarding-left {
+    max-width: 100%;
+  }
+
+  .onboarding-illustration {
+    max-width: 340px;
+  }
+}
+
+@media (max-width: 640px) {
+  .onboarding-page {
+    padding: 24px 18px;
+  }
+
+  .onboarding-grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .invited-row {
+    grid-template-columns: 1fr auto;
+    gap: 8px;
+  }
+
+  .invited-dept {
+    grid-column: 1 / 2;
+  }
+
+  .onboarding-nav {
+    margin-top: 32px;
+  }
+
+  .btn-continue-wide {
+    max-width: none;
+  }
+}

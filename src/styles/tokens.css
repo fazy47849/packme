@@ -1,0 +1,70 @@
+/* PackMe ERP Design System Tokens — Extracted directly from Figma Reference Screens */
+:root {
+  /* Fonts */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+
+  /* Brand & Accent Blues */
+  --blue-primary: #0B8BDC;
+  --blue-bright: #008AEC;
+  --blue-selected: #097BF7;
+  --blue-hover: #0077CE;
+  --blue-deep: #085388;
+  --blue-nav: #0172C2;
+  --blue-progress: #4F91FF;
+  --blue-cyan: #47B8FF;
+  --blue-chart-dark: #053B95;
+  --blue-chart-mid: #3252FF;
+  --blue-chart-light: #4C8BFF;
+  --blue-indicator: #4DA8FF;
+
+  /* Welcome Light Surfaces */
+  --surface-white: #FFFFFF;
+  --surface-hero: #1D384B;
+  --text-dark: #111827;
+  --text-dark-body: #1E293B;
+
+  /* Dark ERP & Onboarding Surfaces */
+  --bg-canvas: #010812;
+  --bg-shell: #1C2127;
+  --bg-card: #1E2225;
+  --bg-card-hover: #24292D;
+  --bg-kpi: #122029;
+  --bg-kpi-mini: #101B26;
+  --bg-input-dark: #0B1016;
+  --bg-profile-pill: #080C10;
+  --bg-ice: #F1FAFF;
+
+  /* Borders */
+  --border-shell: #2C333B;
+  --border-card: #2E343A;
+  --border-kpi: #1E3545;
+  --border-kpi-mini: #1C3552;
+  --border-input: rgba(255, 255, 255, 0.28);
+  --border-subtle: rgba(255, 255, 255, 0.12);
+
+  /* Typography Colors */
+  --text-primary: #FFFFFF;
+  --text-secondary: #D1D5DB;
+  --text-muted: #8B95A1;
+  --text-dim: #6B7280;
+
+  /* Semantic Colors */
+  --green: #19A739;
+  --green-bright: #22C55E;
+  --red: #DC2E2F;
+  --red-soft: #EF4444;
+  --orange: #F58B1F;
+  --purple: #9353D3;
+
+  /* Layout Metrics */
+  --header-height: 72px;
+  --sidebar-width: 238px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-pill: 9999px;
+
+  /* Transitions */
+  --ease-fast: 150ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
